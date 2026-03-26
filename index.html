@@ -526,6 +526,159 @@
     line-height: 1.6;
   }
 
+  /* ── BOTÓN REQUISITOS ── */
+  .req-btn-wrapper {
+    text-align: center;
+    margin: 0 0 52px;
+  }
+  .req-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--azul);
+    color: var(--marfil);
+    border: none;
+    border-radius: 8px;
+    padding: 14px 28px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .req-btn:hover {
+    background: #1a3a6b;
+    transform: translateY(-2px);
+  }
+  .req-btn .btn-icon {
+    width: 24px; height: 24px;
+    background: var(--dorado);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+  }
+  .req-btn.abierto .btn-icon { transform: rotate(180deg); }
+  .req-btn-hint {
+    font-size: 11px;
+    color: var(--gris);
+    margin-top: 8px;
+    font-style: italic;
+  }
+
+  /* ── SECCIÓN REQUISITOS INTEGRADA ── */
+  #seccion-requisitos {
+    display: none;
+    border-top: 2px solid var(--dorado);
+    padding-top: 48px;
+    margin-bottom: 48px;
+    animation: fadeIn 0.4s ease;
+  }
+  #seccion-requisitos.visible { display: block; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .req-intro-banner {
+    background: white;
+    border-left: 4px solid var(--dorado);
+    border-radius: 0 8px 8px 0;
+    padding: 18px 22px;
+    margin-bottom: 36px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .req-intro-banner p { font-size: 13px; color: var(--gris); line-height: 1.7; }
+  .req-intro-banner p strong { color: var(--azul); font-weight: 600; }
+  .req-sub-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .req-sub-icon {
+    width: 38px; height: 38px;
+    background: var(--azul);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .req-sub-titulo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--azul);
+  }
+  .req-bloque { margin-bottom: 36px; }
+  .req-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 12px;
+  }
+  .r-card {
+    background: white;
+    border-radius: 10px;
+    border: 1px solid rgba(15,39,71,0.08);
+    padding: 16px;
+    transition: transform 0.2s ease;
+  }
+  .r-card:hover { transform: translateY(-2px); }
+  .r-card-emoji { font-size: 22px; margin-bottom: 8px; display: block; }
+  .r-card-label { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--dorado); font-weight: 600; margin-bottom: 5px; }
+  .r-card-title { font-size: 12px; font-weight: 600; color: var(--azul); margin-bottom: 6px; }
+  .r-card-desc { font-size: 11px; color: var(--gris); line-height: 1.6; }
+  .r-badge { display: inline-block; margin-top: 8px; font-size: 9px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; }
+  .r-badge-min { background: rgba(15,39,71,0.08); color: var(--azul); }
+  .r-badge-rec { background: rgba(201,163,78,0.15); color: #8a6a20; }
+  .so-grid2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .so-card2 { background: white; border-radius: 10px; border: 1px solid rgba(15,39,71,0.08); padding: 16px 18px; }
+  .so-card2-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 1px solid rgba(15,39,71,0.06); }
+  .so-icon2 { width: 28px; height: 28px; background: var(--azul); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; }
+  .so-nombre2 { font-size: 12px; font-weight: 600; color: var(--azul); }
+  .nav-grid2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+  .nav-card2 { background: white; border-radius: 10px; border: 1px solid rgba(15,39,71,0.08); padding: 14px; text-align: center; }
+  .nav-emoji2 { font-size: 24px; margin-bottom: 6px; display: block; }
+  .nav-nombre2 { font-size: 11px; font-weight: 600; color: var(--azul); margin-bottom: 3px; }
+  .nav-desc2 { font-size: 10px; color: var(--gris); line-height: 1.4; }
+  .nav-rec2 { display: inline-block; margin-top: 6px; font-size: 8px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; padding: 3px 8px; border-radius: 20px; background: rgba(201,163,78,0.15); color: #8a6a20; }
+  .lector-grid2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+  .lector-card2 { background: white; border-radius: 8px; border: 1px solid rgba(15,39,71,0.08); border-left: 3px solid var(--dorado); padding: 14px 16px; }
+  .lector-sis { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--dorado); font-weight: 600; margin-bottom: 4px; }
+  .lector-nom { font-size: 12px; font-weight: 600; color: var(--azul); margin-bottom: 4px; }
+  .lector-des { font-size: 11px; color: var(--gris); line-height: 1.5; }
+  .tips-grid2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .tip-card2 { background: var(--azul); border-radius: 10px; padding: 18px; display: flex; gap: 12px; align-items: flex-start; }
+  .tip-num2 { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; color: var(--dorado); line-height: 1; min-width: 26px; }
+  .tip-tit2 { font-size: 11px; font-weight: 600; color: var(--marfil); margin-bottom: 4px; }
+  .tip-txt2 { font-size: 10.5px; color: rgba(247,242,232,0.65); line-height: 1.6; font-weight: 300; }
+  .r-alerta { background: rgba(201,163,78,0.1); border: 1px solid rgba(201,163,78,0.3); border-radius: 8px; padding: 14px 18px; display: flex; gap: 10px; align-items: flex-start; margin-top: 16px; }
+  .r-alerta p { font-size: 11.5px; color: var(--gris); line-height: 1.65; }
+  .r-alerta p strong { color: var(--azul); font-weight: 600; }
+
+  /* ── BOTÓN VOLVER ── */
+  .volver-btn-wrapper { text-align: center; margin-top: 40px; }
+  .volver-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: var(--azul);
+    border: 1px solid rgba(15,39,71,0.25);
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+  .volver-btn:hover { background: white; border-color: var(--dorado); color: var(--azul); }
+
   /* ── FOOTER ── */
   footer {
     background: var(--azul);
@@ -1153,11 +1306,142 @@
     </div>
   </div>
 
+  <!-- BOTÓN REQUISITOS TÉCNICOS -->
+  <div id="top-syllabus"></div>
+  <div class="req-btn-wrapper">
+    <button class="req-btn" id="btn-requisitos" onclick="toggleRequisitos()">
+      <span class="btn-icon">⚙️</span>
+      Requisitos Técnicos del Curso
+    </button>
+    <p class="req-btn-hint">Haz clic para ver todo lo que necesitas antes de comenzar</p>
+  </div>
+
+  <!-- SECCIÓN REQUISITOS INTEGRADA -->
+  <div id="seccion-requisitos">
+
+    <!-- INTRO -->
+    <div class="req-intro-banner">
+      <div style="font-size:20px; flex-shrink:0;">💡</div>
+      <p>Para que tu experiencia en el curso sea fluida y sin interrupciones, revisa que tu equipo cumpla con los requisitos mínimos. <strong>Siempre se recomienda usar las versiones más recientes</strong> de tu sistema operativo y navegador. La plataforma está diseñada para funcionar incluso con conexiones limitadas, pero entre mejores condiciones tengas, mejor será tu experiencia.</p>
+    </div>
+
+    <!-- PANTALLA Y HARDWARE -->
+    <div class="req-bloque">
+      <div class="req-sub-header">
+        <div class="req-sub-icon">🖥️</div>
+        <h3 class="req-sub-titulo">Pantalla y hardware</h3>
+      </div>
+      <div class="req-cards-grid">
+        <div class="r-card"><span class="r-card-emoji">📐</span><div class="r-card-label">Tamaño de pantalla</div><div class="r-card-title">Mínimo 800 × 600 px</div><p class="r-card-desc">Resolución estándar para laptop o computadora de escritorio.</p><span class="r-badge r-badge-min">Mínimo</span></div>
+        <div class="r-card"><span class="r-card-emoji">🧠</span><div class="r-card-label">Memoria RAM</div><div class="r-card-title">2 GB RAM</div><p class="r-card-desc">Suficiente para navegar el curso sin problemas.</p><span class="r-badge r-badge-min">Mínimo</span></div>
+        <div class="r-card"><span class="r-card-emoji">⚡</span><div class="r-card-label">Procesador</div><div class="r-card-title">1.8 GHz o superior</div><p class="r-card-desc">Se recomienda un equipo con no más de 5 años de antigüedad.</p><span class="r-badge r-badge-rec">Recomendado</span></div>
+        <div class="r-card"><span class="r-card-emoji">📶</span><div class="r-card-label">Velocidad de internet</div><div class="r-card-title">Mínimo 5 Mbps</div><p class="r-card-desc">La plataforma está optimizada para ancho de banda limitado.</p><span class="r-badge r-badge-min">Mínimo</span></div>
+      </div>
+    </div>
+
+    <!-- SISTEMAS OPERATIVOS -->
+    <div class="req-bloque">
+      <div class="req-sub-header">
+        <div class="req-sub-icon">💻</div>
+        <h3 class="req-sub-titulo">Sistemas operativos compatibles</h3>
+      </div>
+      <div class="so-grid2">
+        <div class="so-card2"><div class="so-card2-header"><div class="so-icon2">🪟</div><span class="so-nombre2">Windows</span></div><ul class="lista-limpia"><li>Windows 7 o más reciente</li><li>Windows 10: requiere la Actualización Aniversario para enviar tareas</li><li>Windows 11: compatible sin configuración adicional</li></ul></div>
+        <div class="so-card2"><div class="so-card2-header"><div class="so-icon2">🍎</div><span class="so-nombre2">Mac</span></div><ul class="lista-limpia"><li>Mac OS X 11.5 o más reciente</li><li>Compatible con Safari, Chrome y Firefox</li><li>Se recomienda mantener el sistema actualizado</li></ul></div>
+        <div class="so-card2"><div class="so-card2-header"><div class="so-icon2">🐧</div><span class="so-nombre2">Linux / Chrome OS</span></div><ul class="lista-limpia"><li>Linux en versiones modernas</li><li>Chrome OS compatible</li><li>Se recomienda usar Google Chrome</li></ul></div>
+        <div class="so-card2"><div class="so-card2-header"><div class="so-icon2">📱</div><span class="so-nombre2">Dispositivos móviles</span></div><ul class="lista-limpia"><li>iOS 12 o más reciente (iPhone / iPad)</li><li>Android 8 o más reciente</li><li>Se recomienda usar la app móvil de Escolaris</li></ul></div>
+      </div>
+    </div>
+
+    <!-- NAVEGADORES -->
+    <div class="req-bloque">
+      <div class="req-sub-header">
+        <div class="req-sub-icon">🌐</div>
+        <h3 class="req-sub-titulo">Navegadores recomendados</h3>
+      </div>
+      <div class="nav-grid2">
+        <div class="nav-card2"><span class="nav-emoji2">🟡</span><div class="nav-nombre2">Google Chrome</div><div class="nav-desc2">Versión más reciente</div><span class="nav-rec2">⭐ Mejor opción</span></div>
+        <div class="nav-card2"><span class="nav-emoji2">🔵</span><div class="nav-nombre2">Mozilla Firefox</div><div class="nav-desc2">Versión más reciente</div><span class="nav-rec2">⭐ Recomendado</span></div>
+        <div class="nav-card2"><span class="nav-emoji2">🔷</span><div class="nav-nombre2">Microsoft Edge</div><div class="nav-desc2">Versión más reciente</div></div>
+        <div class="nav-card2"><span class="nav-emoji2">🧭</span><div class="nav-nombre2">Safari</div><div class="nav-desc2">Solo Mac e iOS</div></div>
+      </div>
+      <div class="r-alerta"><span style="font-size:16px; flex-shrink:0;">⚠️</span><p><strong>Importante:</strong> Mantén siempre tu navegador actualizado para garantizar que todas las funciones del curso trabajen correctamente.</p></div>
+    </div>
+
+    <!-- LECTORES DE PANTALLA -->
+    <div class="req-bloque">
+      <div class="req-sub-header">
+        <div class="req-sub-icon">♿</div>
+        <h3 class="req-sub-titulo">Accesibilidad · Lectores de pantalla</h3>
+      </div>
+      <div class="lector-grid2">
+        <div class="lector-card2"><div class="lector-sis">Mac</div><div class="lector-nom">VoiceOver</div><div class="lector-des">Última versión para Safari. Integrado en macOS, no requiere instalación adicional.</div></div>
+        <div class="lector-card2"><div class="lector-sis">PC · Windows</div><div class="lector-nom">JAWS</div><div class="lector-des">Última versión para Internet Explorer.</div></div>
+        <div class="lector-card2"><div class="lector-sis">PC · Windows</div><div class="lector-nom">NVDA</div><div class="lector-des">Última versión para Firefox. Opción gratuita y de código abierto.</div></div>
+      </div>
+      <div class="r-alerta"><span style="font-size:16px; flex-shrink:0;">ℹ️</span><p><strong>Nota:</strong> Los lectores de pantalla no tienen soporte en Google Chrome dentro de Escolaris. Si usas lector de pantalla, te recomendamos Safari, Internet Explorer o Firefox.</p></div>
+    </div>
+
+    <!-- TIPS -->
+    <div class="req-bloque">
+      <div class="req-sub-header">
+        <div class="req-sub-icon">✨</div>
+        <h3 class="req-sub-titulo">Tips para una mejor experiencia</h3>
+      </div>
+      <div class="tips-grid2">
+        <div class="tip-card2"><div class="tip-num2">01</div><div><div class="tip-tit2">Usa audífonos</div><div class="tip-txt2">Para los audios y videos del curso, los audífonos mejoran la concentración y la calidad del aprendizaje.</div></div></div>
+        <div class="tip-card2"><div class="tip-num2">02</div><div><div class="tip-tit2">Cierra pestañas innecesarias</div><div class="tip-txt2">Reduce distracciones y mejora el rendimiento de tu equipo mientras tomas el curso.</div></div></div>
+        <div class="tip-card2"><div class="tip-num2">03</div><div><div class="tip-tit2">Busca un lugar tranquilo</div><div class="tip-txt2">Este curso requiere reflexión personal. Un ambiente sin interrupciones potencia tu aprendizaje.</div></div></div>
+        <div class="tip-card2"><div class="tip-num2">04</div><div><div class="tip-tit2">Ten a mano papel y lápiz</div><div class="tip-txt2">Muchas actividades invitan a escribir. Tomar notas a mano refuerza mejor lo que aprendes.</div></div></div>
+        <div class="tip-card2"><div class="tip-num2">05</div><div><div class="tip-tit2">Actualiza tu navegador</div><div class="tip-txt2">Antes de comenzar, asegúrate de tener la versión más reciente de tu navegador preferido.</div></div></div>
+        <div class="tip-card2"><div class="tip-num2">06</div><div><div class="tip-tit2">Conéctate a buen WiFi</div><div class="tip-txt2">Prefiere una conexión WiFi estable sobre datos móviles para evitar interrupciones.</div></div></div>
+      </div>
+    </div>
+
+    <!-- BOTÓN VOLVER -->
+    <div class="volver-btn-wrapper">
+      <button class="volver-btn" onclick="volverSyllabus()">
+        ↑ Volver al Syllabus
+      </button>
+    </div>
+
+  </div><!-- /seccion-requisitos -->
+
 </div>
 
 <footer>
   <span>Extraordinarios</span> · Liderazgo que transforma · Syllabus Institucional · Nivel 1
 </footer>
+
+<script>
+  function toggleRequisitos() {
+    const seccion = document.getElementById('seccion-requisitos');
+    const btn = document.getElementById('btn-requisitos');
+    const abierto = seccion.classList.contains('visible');
+    if (abierto) {
+      seccion.classList.remove('visible');
+      btn.classList.remove('abierto');
+      btn.querySelector('span').textContent = '⚙️';
+    } else {
+      seccion.classList.add('visible');
+      btn.classList.add('abierto');
+      btn.querySelector('span').textContent = '✕';
+      setTimeout(() => {
+        seccion.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 100);
+    }
+  }
+
+  function volverSyllabus() {
+    const seccion = document.getElementById('seccion-requisitos');
+    const btn = document.getElementById('btn-requisitos');
+    seccion.classList.remove('visible');
+    btn.classList.remove('abierto');
+    btn.querySelector('span').textContent = '⚙️';
+    document.getElementById('top-syllabus').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+</script>
+
 
 </body>
 </html>
