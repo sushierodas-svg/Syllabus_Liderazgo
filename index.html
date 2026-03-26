@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syllabus Institucional · Nivel 1 · Extraordinarios</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --azul: #0F2747;
+    --dorado: #C9A34E;
+    --marfil: #F7F2E8;
+    --gris: #4B5563;
+    --blanco: #ffffff;
+    --marfil-dark: #ede7d6;
+    --azul-light: rgba(15,39,71,0.06);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--marfil);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--azul);
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--azul);
+    padding: 56px 48px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 280px; height: 280px;
+    border: 1px solid rgba(201,163,78,0.12);
+    border-radius: 50%;
+  }
+  header::after {
+    content: '';
+    position: absolute;
+    bottom: -50px; left: 40%;
+    width: 180px; height: 180px;
+    border: 1px solid rgba(201,163,78,0.08);
+    border-radius: 50%;
+  }
+  .header-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+  .header-tag {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--dorado);
+    margin-bottom: 18px;
+    display: block;
+  }
+  header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: var(--marfil);
+    line-height: 1.1;
+    margin-bottom: 8px;
+  }
+  header h1 em {
+    color: var(--dorado);
+    font-style: italic;
+  }
+  .header-sub {
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(247,242,232,0.5);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+  .header-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    border-top: 1px solid rgba(201,163,78,0.25);
+    padding-top: 24px;
+  }
+  .meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .meta-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dorado);
+    font-weight: 600;
+  }
+  .meta-value {
+    font-size: 12px;
+    color: rgba(247,242,232,0.8);
+    font-weight: 400;
+  }
+
+  /* ── LAYOUT ── */
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+
+  /* ── SECCIÓN ── */
+  .seccion {
+    margin-bottom: 52px;
+  }
+
+  .seccion-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(15,39,71,0.1);
+  }
+  .seccion-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--dorado);
+    line-height: 1;
+    min-width: 36px;
+  }
+  .seccion-titulo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--azul);
+    line-height: 1.2;
+  }
+
+  /* ── TEXTO GENERAL ── */
+  .texto {
+    font-size: 13px;
+    line-height: 1.85;
+    color: var(--gris);
+    font-weight: 400;
+  }
+  .texto strong {
+    color: var(--azul);
+    font-weight: 600;
+  }
+
+  /* ── BLOQUE DESTACADO ── */
+  .bloque-destacado {
+    background: var(--azul);
+    border-radius: 10px;
+    padding: 28px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .bloque-destacado::before {
+    content: '"';
+    position: absolute;
+    right: 20px; top: -12px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 100px;
+    color: rgba(201,163,78,0.12);
+    line-height: 1;
+  }
+  .bloque-destacado p {
+    font-size: 13.5px;
+    line-height: 1.85;
+    color: rgba(247,242,232,0.85);
+    font-weight: 300;
+  }
+
+  /* ── LISTA LIMPIA ── */
+  .lista-limpia {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .lista-limpia li {
+    font-size: 13px;
+    color: var(--gris);
+    line-height: 1.6;
+    padding-left: 18px;
+    position: relative;
+  }
+  .lista-limpia li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 8px;
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: var(--dorado);
+  }
+
+  /* ── LISTA NUMERADA ── */
+  .lista-numerada {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    counter-reset: item;
+  }
+  .lista-numerada li {
+    font-size: 13px;
+    color: var(--gris);
+    line-height: 1.6;
+    padding-left: 32px;
+    position: relative;
+    counter-increment: item;
+  }
+  .lista-numerada li::before {
+    content: counter(item);
+    position: absolute;
+    left: 0; top: 0;
+    width: 20px; height: 20px;
+    background: var(--azul);
+    color: var(--dorado);
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  /* ── GRID INFO GENERAL ── */
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 12px;
+  }
+  .info-item {
+    background: white;
+    border: 1px solid rgba(15,39,71,0.08);
+    border-left: 3px solid var(--dorado);
+    border-radius: 6px;
+    padding: 14px 16px;
+  }
+  .info-item-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dorado);
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+  .info-item-value {
+    font-size: 12.5px;
+    color: var(--azul);
+    font-weight: 500;
+    line-height: 1.4;
+  }
+
+  /* ── UNIDADES ── */
+  .unidades-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 16px;
+  }
+  .unidad-card {
+    background: white;
+    border-radius: 10px;
+    border: 1px solid rgba(15,39,71,0.08);
+    overflow: hidden;
+  }
+  .unidad-header {
+    background: var(--azul);
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .unidad-num {
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--dorado);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dorado);
+    flex-shrink: 0;
+  }
+  .unidad-titulo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--marfil);
+    line-height: 1.2;
+  }
+  .unidad-body {
+    padding: 18px 20px;
+  }
+  .unidad-proposito {
+    font-size: 11.5px;
+    color: var(--gris);
+    line-height: 1.65;
+    font-style: italic;
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(15,39,71,0.07);
+  }
+  .unidad-sub {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dorado);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .clases-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 14px;
+  }
+  .clases-list li {
+    font-size: 11.5px;
+    color: var(--azul);
+    font-weight: 500;
+    padding-left: 16px;
+    position: relative;
+    line-height: 1.4;
+  }
+  .clases-list li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 6px;
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: var(--dorado);
+  }
+  .aprendizajes-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .aprendizajes-list li {
+    font-size: 11px;
+    color: var(--gris);
+    line-height: 1.5;
+    padding-left: 14px;
+    position: relative;
+  }
+  .aprendizajes-list li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--dorado);
+    font-size: 10px;
+  }
+
+  /* ── COMPETENCIAS ESPECÍFICAS ── */
+  .competencias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 14px;
+  }
+  .competencia-card {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid rgba(15,39,71,0.08);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .competencia-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(15,39,71,0.09);
+  }
+  .comp-header {
+    background: var(--azul);
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .comp-num {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    border: 1px solid var(--dorado);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dorado);
+    flex-shrink: 0;
+  }
+  .comp-titulo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--marfil);
+    line-height: 1.2;
+  }
+  .comp-body {
+    padding: 14px 16px;
+  }
+  .comp-label {
+    font-size: 8px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dorado);
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+  .comp-desc {
+    font-size: 11.5px;
+    color: var(--gris);
+    line-height: 1.65;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(15,39,71,0.06);
+  }
+  .indicadores-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .indicadores-list li {
+    font-size: 10.5px;
+    color: var(--gris);
+    line-height: 1.5;
+    padding-left: 13px;
+    position: relative;
+  }
+  .indicadores-list li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 6px;
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: var(--dorado);
+  }
+
+  /* ── COLUMNAS ── */
+  .dos-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  @media (max-width: 600px) {
+    .dos-columnas { grid-template-columns: 1fr; }
+    .unidades-grid { grid-template-columns: 1fr; }
+    header { padding: 36px 24px; }
+    header h1 { font-size: 34px; }
+  }
+
+  /* ── CONTENIDOS ── */
+  .contenidos-bloque {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid rgba(15,39,71,0.08);
+    padding: 20px 22px;
+  }
+  .contenidos-titulo {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dorado);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+
+  /* ── EVALUACIÓN ── */
+  .eval-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 10px;
+  }
+  .eval-item {
+    background: white;
+    border-radius: 6px;
+    border: 1px solid rgba(15,39,71,0.08);
+    border-top: 3px solid var(--dorado);
+    padding: 14px 16px;
+    font-size: 12px;
+    color: var(--azul);
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  /* ── PERFIL DE SALIDA ── */
+  .perfil-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+  }
+  .perfil-item {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid rgba(15,39,71,0.08);
+    padding: 16px 18px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .perfil-icon {
+    width: 28px; height: 28px;
+    background: var(--azul);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dorado);
+  }
+  .perfil-texto {
+    font-size: 12px;
+    color: var(--gris);
+    line-height: 1.6;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--azul);
+    text-align: center;
+    padding: 28px 24px;
+    font-size: 10px;
+    color: rgba(247,242,232,0.35);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  footer span { color: var(--dorado); }
+
+  /* ── DIVIDER ── */
+  .divider {
+    width: 48px;
+    height: 1px;
+    background: var(--dorado);
+    margin: 16px 0;
+    opacity: 0.6;
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <span class="header-tag">Syllabus Institucional · Programa de Liderazgo</span>
+    <h1>Nivel 1<br><em>Fundamentos Personales</em></h1>
+    <p class="header-sub">Autoliderazgo · Carácter · Dirección</p>
+    <div class="header-meta">
+      <div class="meta-item">
+        <span class="meta-label">Autor</span>
+        <span class="meta-value">Eduardo Montano</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Modalidad</span>
+        <span class="meta-value">100% en línea</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Duración</span>
+        <span class="meta-value">20 clases</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Naturaleza</span>
+        <span class="meta-value">Formativo</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Enfoque</span>
+        <span class="meta-value">Desarrollo personal y autoliderazgo</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+
+  <!-- 1. INFORMACIÓN GENERAL -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">1</span>
+      <h2 class="seccion-titulo">Información general</h2>
+    </div>
+    <div class="info-grid">
+      <div class="info-item">
+        <div class="info-item-label">Nombre del curso</div>
+        <div class="info-item-value">Curso de Liderazgo</div>
+      </div>
+      <div class="info-item">
+        <div class="info-item-label">Nivel</div>
+        <div class="info-item-value">Nivel 1 — Fundamentos personales</div>
+      </div>
+      <div class="info-item">
+        <div class="info-item-label">Autor</div>
+        <div class="info-item-value">Eduardo Montano</div>
+      </div>
+      <div class="info-item">
+        <div class="info-item-label">Modalidad</div>
+        <div class="info-item-value">100% en línea</div>
+      </div>
+      <div class="info-item">
+        <div class="info-item-label">Duración</div>
+        <div class="info-item-value">20 clases</div>
+      </div>
+      <div class="info-item">
+        <div class="info-item-label">Naturaleza del curso</div>
+        <div class="info-item-value">Formativo</div>
+      </div>
+      <div class="info-item" style="grid-column: 1 / -1;">
+        <div class="info-item-label">Población objetivo</div>
+        <div class="info-item-value">Personas interesadas en desarrollar liderazgo personal y relacional, fortaleciendo competencias como autoconocimiento, toma de decisiones, comunicación, pensamiento crítico, responsabilidad, influencia positiva y dirección de vida.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. JUSTIFICACIÓN -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">2</span>
+      <h2 class="seccion-titulo">Justificación</h2>
+    </div>
+    <div class="bloque-destacado">
+      <p>El liderazgo auténtico no comienza dirigiendo a otros, sino aprendiendo a dirigirse a uno mismo. Antes de influir de manera positiva en una familia, un equipo, una organización o cualquier entorno relacional, la persona necesita bases internas sólidas: verdad, carácter, criterio, consistencia, comunicación responsable y dirección personal.</p>
+      <br>
+      <p>Este nivel responde a esa necesidad. Su propósito es acompañar al estudiante en el desarrollo de autoconocimiento, toma de decisiones, regulación personal, pensamiento crítico, construcción de confianza, manejo del tiempo, resiliencia y discernimiento relacional. El Nivel 1 establece los cimientos del curso completo, porque forma la estructura interna desde la cual una persona puede ejercer liderazgo con más claridad, responsabilidad y coherencia.</p>
+    </div>
+  </div>
+
+  <!-- 3. DESCRIPCIÓN -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">3</span>
+      <h2 class="seccion-titulo">Descripción del nivel</h2>
+    </div>
+    <p class="texto">El Nivel 1 introduce al estudiante en los fundamentos personales del liderazgo. A lo largo de sus 20 clases, trabaja temas relacionados con identidad, historia personal, toma de decisiones, fortalezas y debilidades, autocuidado, verdad, carácter, confianza, lenguaje, escucha, límites, tiempo, resiliencia, influencia del entorno y ejemplo personal.</p>
+    <div class="divider"></div>
+    <p class="texto">El nivel concluye con un proyecto integrador: una <strong>carta al yo del futuro</strong>, mediante la cual el estudiante articula quién quiere ser, qué principios quiere sostener y qué hábitos desea cultivar.</p>
+  </div>
+
+  <!-- 4. PROPÓSITO FORMATIVO -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">4</span>
+      <h2 class="seccion-titulo">Propósito formativo</h2>
+    </div>
+    <p class="texto">Fortalecer en el estudiante las bases del autoliderazgo, de manera que desarrolle mayor conciencia de sí mismo, más claridad para decidir, más consistencia en su conducta y una vida cotidiana más coherente, responsable y dirigida.</p>
+  </div>
+
+  <!-- 5. COMPETENCIA GENERAL -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">5</span>
+      <h2 class="seccion-titulo">Competencia general</h2>
+    </div>
+    <div class="bloque-destacado">
+      <p>Desarrolla autoliderazgo con verdad, carácter y dirección, mediante el autoconocimiento, la toma de decisiones responsables, la regulación personal y la construcción de hábitos, relaciones y acciones coherentes que le permitan influir positivamente en su vida cotidiana.</p>
+    </div>
+  </div>
+
+  <!-- 6. COMPETENCIAS ESPECÍFICAS -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">6</span>
+      <h2 class="seccion-titulo">Competencias específicas e indicadores de logro</h2>
+    </div>
+    <div class="competencias-grid">
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">1</div><div class="comp-titulo">Autoconocimiento e identidad</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Reconoce la influencia de su historia, fortalezas, debilidades, patrones y gatillos personales para construir una identidad más consciente e intencional.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Identifica elementos de su historia que han influido en su forma de pensar y reaccionar.</li>
+            <li>Reconoce al menos una fortaleza y una debilidad con honestidad.</li>
+            <li>Distingue entre lo que recibió de su entorno y lo que hoy decide sostener o cambiar.</li>
+            <li>Expresa con mayor claridad quién quiere llegar a ser.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">2</div><div class="comp-titulo">Toma de decisiones con criterio</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Elige acciones que construyen su vida y su carácter, distinguiendo entre impulso, comodidad inmediata y dirección correcta.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Reconoce decisiones pequeñas que impactan su dirección personal.</li>
+            <li>Diferencia entre alivio rápido y decisión que construye.</li>
+            <li>Justifica decisiones a partir de criterio, no solo de emoción o impulso.</li>
+            <li>Propone acciones concretas para elegir mejor en situaciones cotidianas.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">3</div><div class="comp-titulo">Carácter y consistencia</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Sostiene lo correcto con firmeza, incluso cuando hay incomodidad, presión, cansancio o tentación.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Distingue carácter de dureza, orgullo o simple intensidad.</li>
+            <li>Identifica situaciones donde le cuesta sostener lo correcto.</li>
+            <li>Reconoce "salidas fáciles" que lo debilitan.</li>
+            <li>Formula acciones concretas para fortalecer consistencia en su vida diaria.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">4</div><div class="comp-titulo">Integridad personal</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Valora la verdad, la coherencia y la responsabilidad como base de su conducta, su palabra y sus relaciones.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Reconoce el impacto de la verdad y de la mentira en la confianza.</li>
+            <li>Diferencia entre honestidad y brutalidad.</li>
+            <li>Identifica situaciones donde tiende a maquillar, ocultar o exagerar.</li>
+            <li>Propone maneras de responder con mayor verdad y responsabilidad.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">5</div><div class="comp-titulo">Pensamiento crítico</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Analiza situaciones, mensajes y decisiones con mayor claridad, verificando antes de reaccionar y evitando actuar desde suposiciones o presión.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Distingue entre hecho, interpretación y emoción.</li>
+            <li>Identifica información o mensajes que requieren más verificación.</li>
+            <li>Formula preguntas útiles antes de concluir o reaccionar.</li>
+            <li>Demuestra mayor capacidad para frenar respuestas impulsivas.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">6</div><div class="comp-titulo">Autocuidado físico y emocional</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Identifica necesidades básicas de descanso, regulación, movimiento y orden personal para sostener mejor su bienestar y su liderazgo.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Reconoce señales físicas y emocionales de desgaste.</li>
+            <li>Identifica áreas descuidadas de su autocuidado.</li>
+            <li>Propone decisiones pequeñas y realistas para cuidarse mejor.</li>
+            <li>Relaciona su estado físico y emocional con la calidad de sus respuestas.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">7</div><div class="comp-titulo">Regulación emocional</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Reconoce impulsos, emociones y reacciones automáticas, y desarrolla respuestas más conscientes y constructivas.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Identifica emociones que lo empujan a actuar impulsivamente.</li>
+            <li>Distingue valentía de impulsividad.</li>
+            <li>Reconoce gatillos personales y sus efectos en el tono o la conducta.</li>
+            <li>Aplica pausas, filtros o acciones concretas para responder mejor.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">8</div><div class="comp-titulo">Comunicación responsable</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Usa sus palabras con intención, respeto y claridad, comprendiendo el impacto que tienen en los demás y en la calidad de sus relaciones.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Reconoce que sus palabras construyen o dañan.</li>
+            <li>Identifica formas de lenguaje que generan más conflicto.</li>
+            <li>Reescribe mensajes o respuestas de manera más clara y respetuosa.</li>
+            <li>Usa con mayor intención su tono, claridad y dirección al hablar.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">9</div><div class="comp-titulo">Escucha y empatía</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Escucha con atención, comprende mejor la experiencia del otro y responde con mayor respeto y sensibilidad.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Distingue entre oír y escuchar de verdad.</li>
+            <li>Identifica actitudes que rompen la escucha.</li>
+            <li>Refleja con mayor claridad lo que la otra persona comunica.</li>
+            <li>Muestra respuestas más empáticas sin perder firmeza ni criterio.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">10</div><div class="comp-titulo">Límites sanos</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Establece límites claros para proteger su dignidad, su tiempo, su energía y sus relaciones, sin agresión ni evasión.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Reconoce situaciones donde necesita decir "no" o marcar límites.</li>
+            <li>Diferencia entre límite sano, agresión y sumisión.</li>
+            <li>Formula respuestas claras y respetuosas para marcar límites.</li>
+            <li>Identifica el costo de decir "sí" cuando por dentro quiere decir "no".</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">11</div><div class="comp-titulo">Gestión del tiempo y prioridades</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Organiza su tiempo con mayor enfoque, identifica lo importante y desarrolla hábitos que favorecen la constancia y la dirección.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Identifica las principales fuentes de distracción en su día.</li>
+            <li>Distingue entre urgencia y prioridad.</li>
+            <li>Propone acciones concretas para ordenar mejor su tiempo.</li>
+            <li>Utiliza herramientas simples para mejorar enfoque y cierre diario.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">12</div><div class="comp-titulo">Resiliencia y aprendizaje del error</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Reconoce errores, aprende de ellos, ajusta su conducta y continúa avanzando sin quedarse atrapado en la excusa o la culpa.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Reconoce errores concretos sin maquillarlos.</li>
+            <li>Diferencia entre excusa, castigo y aprendizaje.</li>
+            <li>Identifica causas reales detrás de una falla.</li>
+            <li>Propone ajustes pequeños y sostenibles para volver al camino.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">13</div><div class="comp-titulo">Discernimiento relacional</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Identifica qué relaciones, influencias y ambientes fortalecen su vida y cuáles la debilitan, para elegir con mayor sabiduría su cercanía y su ejemplo.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Reconoce señales de amistades o ambientes que suman.</li>
+            <li>Identifica influencias que lo drenan o desordenan.</li>
+            <li>Reflexiona sobre lo que su círculo normaliza en su vida.</li>
+            <li>Propone decisiones concretas para cuidar mejor su cercanía y sus límites.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">14</div><div class="comp-titulo">Influencia positiva por ejemplo</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Comprende que liderar también implica modelar con su vida responsabilidad, respeto, coherencia y servicio en lo cotidiano.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Reconoce que siempre está influyendo con su conducta.</li>
+            <li>Identifica microacciones que lo convierten en mejor ejemplo.</li>
+            <li>Distingue entre imagen y coherencia real.</li>
+            <li>Propone acciones concretas para modelar mejor sus valores en lo pequeño.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="competencia-card">
+        <div class="comp-header"><div class="comp-num">15</div><div class="comp-titulo">Proyecto personal con dirección</div></div>
+        <div class="comp-body">
+          <div class="comp-label">Competencia específica</div>
+          <p class="comp-desc">Integra lo aprendido en una visión más clara de quién quiere ser, qué valores quiere sostener y cómo quiere vivir de manera más intencional.</p>
+          <div class="comp-label">Indicadores de logro</div>
+          <ul class="indicadores-list">
+            <li>Expresa con claridad rasgos de identidad que desea construir.</li>
+            <li>Define reglas o principios que quiere sostener.</li>
+            <li>Identifica hábitos concretos que apoyan su dirección personal.</li>
+            <li>Formula un plan sencillo para volver al camino cuando falle o se desordene.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 7. RESULTADOS DE APRENDIZAJE -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">7</span>
+      <h2 class="seccion-titulo">Resultados de aprendizaje esperados</h2>
+    </div>
+    <div class="perfil-grid">
+      <div class="perfil-item"><div class="perfil-icon">1</div><div class="perfil-texto">Reconoce que el liderazgo empieza por liderarse a sí mismo.</div></div>
+      <div class="perfil-item"><div class="perfil-icon">2</div><div class="perfil-texto">Posee mayor claridad sobre su identidad, sus decisiones y sus patrones.</div></div>
+      <div class="perfil-item"><div class="perfil-icon">3</div><div class="perfil-texto">Se comunica con mayor responsabilidad, respeto y claridad.</div></div>
+      <div class="perfil-item"><div class="perfil-icon">4</div><div class="perfil-texto">Escucha y pone límites con más madurez.</div></div>
+      <div class="perfil-item"><div class="perfil-icon">5</div><div class="perfil-texto">Comprende el valor de la verdad, la confianza y el carácter.</div></div>
+      <div class="perfil-item"><div class="perfil-icon">6</div><div class="perfil-texto">Aprende a corregir y volver al camino cuando falla.</div></div>
+      <div class="perfil-item"><div class="perfil-icon">7</div><div class="perfil-texto">Cuenta con una dirección más clara sobre la persona que quiere llegar a ser.</div></div>
+    </div>
+  </div>
+
+  <!-- 8. ORGANIZACIÓN CURRICULAR -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">8</span>
+      <h2 class="seccion-titulo">Organización curricular del nivel</h2>
+    </div>
+    <div class="unidades-grid">
+
+      <div class="unidad-card">
+        <div class="unidad-header">
+          <div class="unidad-num">U1</div>
+          <div class="unidad-titulo">Identidad y autoliderazgo</div>
+        </div>
+        <div class="unidad-body">
+          <p class="unidad-proposito">Comprender que el liderazgo inicia en la forma en que la persona se conoce, se interpreta y se dirige a sí misma.</p>
+          <div class="unidad-sub">Clases</div>
+          <ul class="clases-list">
+            <li>1. ¿Qué es un líder?</li>
+            <li>2. Mi historia familiar y mi identidad</li>
+            <li>3. El poder de una decisión</li>
+            <li>4. Mis fortalezas y mis debilidades</li>
+            <li>5. Autocuidado físico y emocional</li>
+          </ul>
+          <div class="unidad-sub">Aprendizajes esperados</div>
+          <ul class="aprendizajes-list">
+            <li>Comprende el liderazgo como influencia responsable que construye.</li>
+            <li>Reconoce la relación entre historia personal e identidad.</li>
+            <li>Valora el impacto de las decisiones pequeñas repetidas.</li>
+            <li>Identifica fortalezas, debilidades y gatillos personales.</li>
+            <li>Comprende el autocuidado como base del autoliderazgo.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="unidad-card">
+        <div class="unidad-header">
+          <div class="unidad-num">U2</div>
+          <div class="unidad-titulo">Carácter, verdad y criterio</div>
+        </div>
+        <div class="unidad-body">
+          <p class="unidad-proposito">Consolidar una base interior más firme para vivir con integridad, consistencia y pensamiento claro.</p>
+          <div class="unidad-sub">Clases</div>
+          <ul class="clases-list">
+            <li>6. ¿Qué significa tener carácter?</li>
+            <li>7. La importancia de la verdad</li>
+            <li>8. Pensamiento crítico</li>
+            <li>9. Valentía vs. impulsividad</li>
+            <li>10. Cómo construir confianza</li>
+          </ul>
+          <div class="unidad-sub">Aprendizajes esperados</div>
+          <ul class="aprendizajes-list">
+            <li>Diferencia carácter de dureza o intensidad.</li>
+            <li>Comprende la verdad como fundamento de confianza y libertad interior.</li>
+            <li>Desarrolla pensamiento crítico frente a mensajes y reacciones.</li>
+            <li>Distingue valentía real de impulso emocional.</li>
+            <li>Reconoce cómo se construye y destruye la confianza.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="unidad-card">
+        <div class="unidad-header">
+          <div class="unidad-num">U3</div>
+          <div class="unidad-titulo">Comunicación y relaciones sanas</div>
+        </div>
+        <div class="unidad-body">
+          <p class="unidad-proposito">Desarrollar una forma más madura, clara y respetuosa de comunicarse y relacionarse con otros.</p>
+          <div class="unidad-sub">Clases</div>
+          <ul class="clases-list">
+            <li>11. El impacto de mis palabras</li>
+            <li>12. Escucha activa y empatía</li>
+            <li>13. Límites sanos: decir "sí" y "no" con respeto</li>
+          </ul>
+          <div class="unidad-sub">Aprendizajes esperados</div>
+          <ul class="aprendizajes-list">
+            <li>Reconoce el impacto del lenguaje en la confianza y el clima relacional.</li>
+            <li>Desarrolla escucha más atenta y respuestas más empáticas.</li>
+            <li>Aprende a establecer límites claros sin agresión ni evasión.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="unidad-card">
+        <div class="unidad-header">
+          <div class="unidad-num">U4</div>
+          <div class="unidad-titulo">Dirección, resiliencia e influencia</div>
+        </div>
+        <div class="unidad-body">
+          <p class="unidad-proposito">Integrar hábitos de dirección personal y liderazgo cotidiano en la vida práctica.</p>
+          <div class="unidad-sub">Clases</div>
+          <ul class="clases-list">
+            <li>14. Gestión del tiempo y prioridades</li>
+            <li>15. Resiliencia: aprender del error</li>
+            <li>16. Amistades que suman: tu círculo te forma</li>
+            <li>17. Lo que veo en casa: ¿qué aprendo?</li>
+            <li>18. Ser ejemplo para otros, aunque nadie me vea</li>
+            <li>19. Héroes comunes: liderazgos del día a día</li>
+            <li>20. Proyecto final: carta a mi "yo del futuro"</li>
+          </ul>
+          <div class="unidad-sub">Aprendizajes esperados</div>
+          <ul class="aprendizajes-list">
+            <li>Organiza mejor su tiempo y su enfoque.</li>
+            <li>Aprende a leer el error como oportunidad de ajuste.</li>
+            <li>Discierne mejor la influencia de su círculo cercano.</li>
+            <li>Comprende el valor del ejemplo personal y del liderazgo silencioso.</li>
+            <li>Integra todo lo aprendido en un proyecto personal con dirección.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 9. CONTENIDOS -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">9</span>
+      <h2 class="seccion-titulo">Contenidos del nivel</h2>
+    </div>
+    <div class="dos-columnas">
+      <div class="contenidos-bloque">
+        <div class="contenidos-titulo">Contenidos conceptuales</div>
+        <ul class="lista-limpia">
+          <li>Liderazgo personal e identidad</li>
+          <li>Historia familiar y autoconocimiento</li>
+          <li>Decisión, fortalezas y debilidades</li>
+          <li>Autocuidado físico y emocional</li>
+          <li>Carácter, verdad y pensamiento crítico</li>
+          <li>Valentía, impulsividad y confianza</li>
+          <li>Palabras, tono, escucha y empatía</li>
+          <li>Límites, tiempo y prioridades</li>
+          <li>Resiliencia, error y ajuste</li>
+          <li>Amistades, entorno y ejemplo personal</li>
+          <li>Dirección de vida</li>
+        </ul>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:16px;">
+        <div class="contenidos-bloque">
+          <div class="contenidos-titulo">Contenidos procedimentales</div>
+          <ul class="lista-limpia">
+            <li>Analizar experiencias personales</li>
+            <li>Identificar patrones y gatillos</li>
+            <li>Redactar respuestas claras y responsables</li>
+            <li>Distinguir hechos de interpretaciones</li>
+            <li>Formular límites sanos</li>
+            <li>Ordenar prioridades y construir hábitos</li>
+            <li>Integrar aprendizajes en una proyección personal</li>
+          </ul>
+        </div>
+        <div class="contenidos-bloque">
+          <div class="contenidos-titulo">Contenidos actitudinales</div>
+          <ul class="lista-limpia">
+            <li>Honestidad y responsabilidad</li>
+            <li>Apertura a la corrección</li>
+            <li>Autoconciencia y empatía</li>
+            <li>Coherencia y constancia</li>
+            <li>Compromiso con el crecimiento personal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10. ESTRATEGIA DE EVALUACIÓN -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">10</span>
+      <h2 class="seccion-titulo">Estrategia de evaluación</h2>
+    </div>
+    <p class="texto" style="margin-bottom:20px;">La evaluación del Nivel 1 tiene carácter formativo, progresivo y aplicado. Busca valorar comprensión, criterio, reflexión personal y capacidad de traducir los contenidos a la vida real.</p>
+    <div class="eval-grid">
+      <div class="eval-item">Preguntas de reflexión personal</div>
+      <div class="eval-item">Ejercicios de aplicación</div>
+      <div class="eval-item">Análisis de casos</div>
+      <div class="eval-item">Selección múltiple</div>
+      <div class="eval-item">Respuestas abiertas con rúbrica</div>
+      <div class="eval-item">Proyecto final integrador</div>
+    </div>
+    <div class="divider"></div>
+    <p class="texto" style="margin-bottom:12px;">Se valorará que el estudiante:</p>
+    <ul class="lista-limpia">
+      <li>Comprenda el contenido de cada clase.</li>
+      <li>Relacione el contenido con su realidad.</li>
+      <li>Responda con claridad y honestidad.</li>
+      <li>Proponga acciones concretas.</li>
+      <li>Demuestre crecimiento en conciencia, criterio y dirección personal.</li>
+    </ul>
+  </div>
+
+  <!-- 11. EVIDENCIAS DE APRENDIZAJE -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">11</span>
+      <h2 class="seccion-titulo">Evidencias de aprendizaje</h2>
+    </div>
+    <ul class="lista-limpia">
+      <li>Respuestas escritas de reflexión personal.</li>
+      <li>Ejercicios de análisis de casos.</li>
+      <li>Formulación de decisiones concretas de mejora.</li>
+      <li>Identificación de patrones personales y relacionales.</li>
+      <li>Construcción de mini-reglas personales.</li>
+      <li>Aplicación de herramientas prácticas de liderazgo personal.</li>
+      <li>Carta final al yo del futuro.</li>
+    </ul>
+  </div>
+
+  <!-- 12. RECURSOS FORMATIVOS -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">12</span>
+      <h2 class="seccion-titulo">Recursos formativos</h2>
+    </div>
+    <ul class="lista-limpia">
+      <li>Lecturas guiadas por clase.</li>
+      <li>Ejercicios de reflexión.</li>
+      <li>Casos prácticos.</li>
+      <li>Herramientas de liderazgo personal.</li>
+      <li>Videos seleccionados cuando aplican al punto exacto de la clase.</li>
+      <li>Proyecto final integrador.</li>
+    </ul>
+  </div>
+
+  <!-- 13. OBSERVACIONES PEDAGÓGICAS -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span class="seccion-num">13</span>
+      <h2 class="seccion-titulo">Observaciones pedagógicas</h2>
+    </div>
+    <div class="bloque-destacado">
+      <p>Este nivel debe trabajarse desde un tono cercano, claro y exigente, pero siempre constructivo. No busca solo transmitir ideas, sino formar criterio, lenguaje interior y hábitos personales. La clave del proceso está en ayudar al estudiante a pasar de lo abstracto a lo concreto, y de la reflexión a decisiones pequeñas, sostenidas y aplicables.</p>
+      <br>
+      <p>Aunque el curso puede ser aprovechado por personas de distintas edades y contextos, el enfoque pedagógico debe mantener ejemplos cotidianos, cercanos y universales, de modo que cualquier participante pueda aterrizar el aprendizaje a su propia realidad.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <span>Extraordinarios</span> · Liderazgo que transforma · Syllabus Institucional · Nivel 1
+</footer>
+
+</body>
+</html>
